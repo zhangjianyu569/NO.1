@@ -21,4 +21,17 @@ python train.py
 - `result.txt`：每轮 Loss / Accuracy 与测试集准确率
 - `training_curves.png`：Loss 与 Accuracy 曲线图
 
-（以上产物在本机运行 `train.py` 后生成，未随仓库上传。）
+（`simple_cnn_cifar10.pth` 与 `result.txt` 在本机运行 `train.py` 后生成，未随仓库上传；训练曲线图已随报告提取上传。）
+
+## 实验结果（20 epochs, CPU）
+
+- 测试集准确率：**75.72%**；第 20 轮训练准确率：85.06%
+- Loss：1.4957（第 1 轮）→ 0.4260（第 20 轮）
+
+![训练曲线](training_curves.png)
+
+## 文档
+
+- `CIFAR10实验报告.pdf`：方法、结果与分析（含过拟合讨论与改进方向）
+- `关于我对本次实验的一些思考和学习到的东西（CNN）.md`：学习笔记
+- `requirements.txt`：环境依赖与安装说明
