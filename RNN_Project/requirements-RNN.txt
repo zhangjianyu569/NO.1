@@ -1,0 +1,25 @@
+# RNN 时间序列预测实验依赖
+# Python 3.10.22（实测环境）
+# 安装：pip install -r requirements.txt
+#
+# 注意：torch 的 +cu126 是 CUDA 12.6 编译版，仅适用于 NVIDIA 显卡驱动 >= 12.6 的机器。
+# 若只跑 CPU，或显卡架构较新（如 RTX 50 系，算力 sm_120），建议改用官方 CPU 版：
+#   pip install torch==2.13.0 --index-url https://download.pytorch.org/whl/cpu
+# 本实验全程在 CPU 上训练，GPU 版不是必须的。
+
+torch==2.13.0+cu126
+numpy==1.26.4
+pandas==2.0.3
+matplotlib==3.7.2
+
+# 以下是上面四个包自动带入的依赖，锁定版本仅为保证复现
+contourpy==1.3.1
+cycler==0.12.1
+fonttools==4.63.0
+kiwisolver==1.5.0
+packaging==26.3
+pillow==11.1.0
+pyparsing==3.0.9
+python-dateutil==2.9.0.post0
+pytz==2026.5
+tzdata==2026.5

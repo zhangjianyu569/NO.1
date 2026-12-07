@@ -1,0 +1,16 @@
+# Attention Block 文本特征处理 —— 运行依赖
+# 实测环境：Python 3.10.22 + torch 2.13.0
+# 安装：pip install -r requirements.txt
+#
+# 本程序只依赖 PyTorch（另用到 Python 标准库 math、unicodedata），
+# 不需要 numpy / pandas / matplotlib。
+
+torch==2.13.0
+
+# ── 说明 ──────────────────────────────────────────────
+# 1) 模型仅 1440 个参数、数据仅 8 句，CPU 运行不到 1 秒，无需 GPU。
+# 2) 若显卡较新（例如 RTX 50 系，算力 sm_120），预编译的 CUDA 版本可能不兼容并给出告警；
+#    本实验对 GPU 没有要求，直接安装 CPU 版即可（体积更小、无需显卡）：
+#      pip install torch==2.13.0 --index-url https://download.pytorch.org/whl/cpu
+# 3) 若已安装 conda 环境，也可用同一条命令安装到指定环境：
+#      conda run -n pytorch pip install -r requirements.txt
